@@ -2,14 +2,14 @@
  "TM-017-01-time-series-momentum": {
   "role": "test of the chain",
   "since": "2026-09-25",
-  "last": "2026-12-02",
+  "last": "2026-12-03",
   "trading": true,
-  "sessions": 48,
-  "compared": 47,
-  "identical": 46,
+  "sessions": 49,
+  "compared": 48,
+  "identical": 47,
   "gaps": [
    "2026-10-01"
   ],
-  "return": -0.013784
+  "return": -0.012304
  }
 }
