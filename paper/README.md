@@ -8,7 +8,7 @@ survivor.
 
 | Strategy | Role | Since | Sessions | Signals identical | Return |
 |---|---|---|---|---|---|
-| TM-017-01-time-series-momentum | test of the chain | 2026-09-25 | 49 | 47 of 48 | -1.23% |
+| TM-017-01-time-series-momentum | test of the chain | 2026-09-25 | 50 | 48 of 49 | -1.17% |
 
 ## TM-017-01-time-series-momentum
 
@@ -63,3 +63,4 @@ survivor.
 | 2026-12-01 | SPY 14.3%, EFA 14.3%, EEM 14.3%, DBC 14.3% | 45 of 46 (gaps: 2026-10-01) | 97,515.85 |
 | 2026-12-02 | holds | 46 of 47 (gaps: 2026-10-01) | 97,767.65 |
 | 2026-12-03 | holds | 47 of 48 (gaps: 2026-10-01) | 97,682.44 |
+| 2026-12-04 | holds | 48 of 49 (gaps: 2026-10-01) | 97,824.84 |
