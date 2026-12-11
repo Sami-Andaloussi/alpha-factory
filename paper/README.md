@@ -8,7 +8,7 @@ survivor.
 
 | Strategy | Role | Since | Sessions | Signals identical | Return |
 |---|---|---|---|---|---|
-| TM-017-01-time-series-momentum | test of the chain | 2026-09-25 | 54 | 52 of 53 | -1.92% |
+| TM-017-01-time-series-momentum | test of the chain | 2026-09-25 | 55 | 53 of 54 | -3.44% |
 
 ## TM-017-01-time-series-momentum
 
@@ -68,3 +68,4 @@ survivor.
 | 2026-12-08 | holds | 50 of 51 (gaps: 2026-10-01) | 96,784.28 |
 | 2026-12-09 | holds | 51 of 52 (gaps: 2026-10-01) | 96,705.66 |
 | 2026-12-10 | holds | 52 of 53 (gaps: 2026-10-01) | 96,794.62 |
+| 2026-12-11 | holds | 53 of 54 (gaps: 2026-10-01) | 95,554.16 |
